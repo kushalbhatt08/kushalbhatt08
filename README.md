@@ -12,7 +12,9 @@ I enjoy working across the complete analytics lifecycle, from understanding busi
 
 <p align="center">
   <img src="images/Neon Power BI Penguin Dashboard.png" width="200" alt="Power BI"/>
+  &nbsp;&nbsp;&nbsp;
   <img src="images/Neon Python Penguin Coder.png" width="200" alt="Python"/>
+  &nbsp;&nbsp;&nbsp;
   <img src="images/Neon Penguin AI Laptop Icons.png" width="200" alt="AI"/>
 </p>
 
