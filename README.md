@@ -10,6 +10,12 @@ I enjoy working across the complete analytics lifecycle, from understanding busi
 
 ---
 
+<p align="center">
+  <img src="images/powerbi-mascot.png" width="200" alt="Power BI"/>
+  <img src="images/python-mascot.png" width="200" alt="Python"/>
+  <img src="images/ai-mascot.png" width="200" alt="AI"/>
+</p>
+
 ## 🎯 How I Approach Projects
 
 **Data Analysis & Quality:** I focus on understanding the underlying data before analysing it. My work involves data cleaning, transformation, validation, reconciliation and exploratory data analysis to ensure reliable results.
