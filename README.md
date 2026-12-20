@@ -52,12 +52,10 @@ I enjoy working across the complete analytics lifecycle, from understanding busi
 
 ## 🤝 Connect With Me
 
--[LinkedIn](https://www.linkedin.com/in/kushal-bhatt08/)
+-  [LinkedIn](https://www.linkedin.com/in/kushal-bhatt08/)
 
 ---
 ## 🛠️ Check my website:
 
 - [Website](https://kushalbhatt08.github.io/kushal-portfolio/)
 
-&#x20; \<i>Turning data into insights, and insights into better decisions.\</i>
-\</p>
