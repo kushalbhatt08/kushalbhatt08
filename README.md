@@ -8,8 +8,6 @@ My experience spans financial reporting, data reconciliation, data quality, busi
 
 I enjoy working across the complete analytics lifecycle, from understanding business requirements and preparing data to developing analytical models, building dashboards and communicating insights that support better decisions.
 
-\<p align="center">   \<img src="images/python-mascot.png" width="200" alt="Python Analytics Mascot"/>   \&nbsp;\&nbsp;\&nbsp;\&nbsp;   \<img src="images/powerbi-mascot.png" width="200" alt="Power BI Analytics Mascot"/> \</p>
-
 ---
 
 ## 🎯 How I Approach Projects
@@ -36,34 +34,6 @@ I enjoy working across the complete analytics lifecycle, from understanding busi
 
 ---
 
-## 📊 Featured Projects
-
-### 1. Darwin Stormwater Quality Monitoring & Environmental Insights Dashboard
-
-**Power BI | DAX | Power Query | Data Modelling**
-
-- Developed a three-page interactive dashboard using real-world City of Darwin environmental data.
-- Analysed 476 monitoring records across 12 locations and 61 water quality parameters.
-- Developed monitoring coverage KPIs and interactive heatmaps.
-- Identified missing measurements and locations requiring further investigation.
-
-### 2. Healthcare Surgery Scheduling & Optimisation
-
-**Python | Data Analysis | Operational Analytics | CALHN**
-
-- Contributed to an industry capstone project with Central Adelaide Local Health Network.
-- Worked with approximately 7,500 elective surgery patient records.
-- Investigated data inconsistencies and scheduling feasibility.
-- Validated patient prioritisation and Treat-in-Turn scheduling rules.
-
-### 3. Global Population Growth Analysis (1950–2023)
-
-**SQL Server | CTEs | JOINs | Window Functions**
-
-- Cleaned and validated historical population datasets.
-- Applied SQL CTEs, JOINs and window functions.
-- Analysed population trends across countries and continents.
-- Identified long-term global population growth patterns.
 
 ---
 
@@ -76,37 +46,18 @@ I enjoy working across the complete analytics lifecycle, from understanding busi
 
 ---
 
-## 🤝 Professional Interests
-
-I am interested in opportunities across:
-
-- Data Analytics
-- Business Intelligence
-- Power BI Reporting
-- SQL & Data Analysis
-- Operational & Performance Reporting
-- Graduate Data & Analytics Roles
-
 **Location:** Adelaide, South Australia | Open to relocation across Australia.
 
 ---
 
 ## 🤝 Connect With Me
 
-\<p align="left">
-&#x20; \<a href="[https://www.linkedin.com/in/kushal-bhatt08/](https://www.linkedin.com/in/kushal-bhatt08/)">
-&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge\&logo=linkedin)" alt="LinkedIn"/>
-&#x20; \</a>
-&#x20; \<a href="[https://kushalbhatt08.github.io/kushal-portfolio/](https://kushalbhatt08.github.io/kushal-portfolio/)">
-&#x20;   \<img src="[https://img.shields.io/badge/Portfolio-Visit-159A9C?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/Portfolio-Visit-159A9C?style=for-the-badge\&logo=googlechrome\&logoColor=white)" alt="Portfolio"/>
-&#x20; \</a>
-&#x20; \<a href="[https://github.com/kushalbhatt08](https://github.com/kushalbhatt08)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge\&logo=github)" alt="GitHub"/>
-&#x20; \</a>
-\</p>
+[LinkedIn](https://www.linkedin.com/in/kushal-bhatt08/)
 
 ---
+## 🛠️ Check my website:
 
-\<p align="center">
+- [Website](https://kushalbhatt08.github.io/kushal-portfolio/)
+
 &#x20; \<i>Turning data into insights, and insights into better decisions.\</i>
 \</p>
